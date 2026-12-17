@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "br.com.codex.survivalcollection.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "LockedPlayerMovementMixin",
+    "EnderEyeItemMixin",
+    "PlayerDisplayNameMixin",
+    "ServerPlayerTabNameMixin"
+  ],
+  "client": [
+    "ScreenAccessor",
+    "TitleScreenMixin",
+    "PauseScreenMixin",
+    "LockedLobbyCameraMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

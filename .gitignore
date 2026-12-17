@@ -1,0 +1,31 @@
+# Gradle / build output
+.gradle/
+build/
+out/
+run/
+run-data/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# Local working folders (not part of the mod)
+simulations/
+video-e-pagina/
+
+# Local build helper (contains a machine-specific JDK path)
+Compilar.bat
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and crash reports
+*.log
+crash-reports/
